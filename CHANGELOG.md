@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-06-09
+
+### Added
+
+- Stage 3: autonomous evolution — reads only grid size, prints 10 generations with `Generation #n` and `Alive: X` headers
+- Time-based random seed (no seed in input)
+
 ## [0.2.0] - 2026-06-09
 
 ### Added

@@ -15,7 +15,24 @@ Conway's Game of Life implemented in Go, built as part of the [Hyperskill projec
 go run "Game of Life (Go)/task/main.go"
 ```
 
-**Stage 2 — simulate generations** (current): provide grid size, seed, and number of generations:
+**Stage 3 — animated evolution** (current): provide only the grid size; the program prints 10 consecutive generations with headers:
+
+```
+> 6
+Generation #1
+Alive: 14
+OO    
+OOO OO
+...
+Generation #2
+Alive: 12
+...
+```
+
+Input: `N` — grid size (seed is random).  
+Output: 10 generations, each preceded by `Generation #n` and `Alive: X`.
+
+**Stage 2 — simulate generations**: provide grid size, seed, and number of generations:
 
 ```
 > 4 4 0
