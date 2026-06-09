@@ -1,0 +1,8 @@
+*
+!*/
+.idea/
+!*.go
+!go.mod
+!go.sum
+!*.md
+!.gitignore
