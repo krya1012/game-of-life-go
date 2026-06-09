@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-06-09
+
+### Added
+
+- Stage 2: simulate M generations of Game of Life rules from a seeded initial state
+- Toroidal neighbor counting with modular arithmetic for border cells
+- Input format extended to `N S M`
+
 ## [0.1.0] - 2026-06-09
 
 ### Added
